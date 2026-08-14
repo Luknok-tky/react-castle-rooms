@@ -6,11 +6,7 @@ export default function Hall({ question, answer, handleAnswer }) {
       <h1>Hall</h1>
       {/* Render Chamber here */}
 
-      <Corridor
-        question={question}
-        answer={answer}
-        handleAnswer={handleAnswer}
-      />
+      <Corridor question={question} answer={answer} handleAnswer={handleAnswer}/>
     </div>
   );
 }

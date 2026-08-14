@@ -6,11 +6,7 @@ export default function Corridor({ question, answer, handleAnswer }) {
       <h1>Corridor</h1>
       {/* Render Chamber here */}
 
-      <Gallery
-        question={question}
-        answer={answer}
-        handleAnswer={handleAnswer}
-      />
+      <Gallery question={question} answer={answer} handleAnswer={handleAnswer}/>
     </div>
   );
 }
